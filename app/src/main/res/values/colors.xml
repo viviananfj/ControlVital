@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorFondoClaro">#F5F5F5</color>
+    <color name="colorRosaPrimario">#EC769A</color>
+    <color name="colorRosaSecundario">#A35C70</color>
+    <color name="colorGrisOscuroTexto">#3C3C3C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="colorTituloTarjeta">#3C3C3C</color>
+    <color name="colorDetalleTarjeta">#666666</color>
+    <color name="colorFondoTarjeta">#FFFFFF</color>
+    <color name="colorSeparador">#E0E0E0</color>
+    <color name="colorVerdeExito">#4CAF50</color>
+    <color name="colorRojoError">#F44336</color>
+    <color name="colorPendiente">#2196F3</color>
+    <color name="black">#000000</color>
+</resources>

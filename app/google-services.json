@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "101215101497",
+    "project_id": "controlvital-bf895",
+    "storage_bucket": "controlvital-bf895.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101215101497:android:2cd15aa5d302fff33b63e8",
+        "android_client_info": {
+          "package_name": "com.example.controlvital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm25pbU1QrVP4x5-zwZ_EkpxHFZVs39ss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101215101497:android:9e9147c5922ac5f23b63e8",
+        "android_client_info": {
+          "package_name": "com.utfv.controlvital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCm25pbU1QrVP4x5-zwZ_EkpxHFZVs39ss"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

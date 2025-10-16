@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/home_filled"
+        android:title="Inicio" />
+
+    <item
+        android:id="@+id/nav_medicamento"
+        android:icon="@drawable/pill"
+        android:title="Medicamento" />
+
+    <item
+        android:id="@+id/nav_calendario"
+        android:icon="@drawable/calendar"
+        android:title="Calendario" />
+
+    <item
+        android:id="@+id/nav_sintomas"
+        android:icon="@drawable/heartbeat"
+        android:title="Síntomas" />
+
+    <item
+        android:id="@+id/nav_compartir"
+        android:icon="@drawable/compartir"
+        android:title="Compartir" />
+
+</menu>
